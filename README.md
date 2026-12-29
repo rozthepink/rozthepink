@@ -12,4 +12,4 @@ I like networks, Linux and finding out why things break.
 
 **Languages:** Ukrainian and Russian (native), English (fluent), Polish (B2), Japanese (N5-N4)
 
-yaroslav.veretelnyk@proton.me · [LinkedIn](https://linkedin.com/in/yarver)
+hello@kagayaku.net · [LinkedIn](https://linkedin.com/in/yarver)
