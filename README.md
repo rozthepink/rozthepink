@@ -1,16 +1,15 @@
-## Hi there 👋
+### hi, I'm Roz
 
-<!--
-**rozthepink/rozthepink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at PJATK in Warsaw, and a web developer.
+I like networks, Linux and finding out why things break.
 
-Here are some ideas to get you started:
+- Credited in **Red Hat's vulnerability acknowledgements** (2026)
+- Daily-driving Fedora, self-hosting on Proxmox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [jppydict](https://github.com/rozthepink/jppydict): Japanese dictionary with offline mode and quizzes · Python
+- [pacmanjava](https://github.com/rozthepink/pacmanjava): Pac-Man in Java Swing, built with MVC
+
+**Languages:** Ukrainian and Russian (native), English (fluent), Polish (B2), Japanese (N5-N4)
+
+yaroslav.veretelnyk@proton.me · [LinkedIn](https://linkedin.com/in/yarver)
