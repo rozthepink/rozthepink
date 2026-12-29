@@ -3,7 +3,7 @@
 Cybersecurity student at PJATK in Warsaw, and a web developer.
 I like networks, Linux and finding out why things break.
 
-- Credited in **Red Hat's vulnerability acknowledgements** (2026)
+- Credited in [**Red Hat's vulnerability acknowledgements**](https://access.redhat.com/kb/66234) (2026)
 - Daily-driving Fedora, self-hosting on Proxmox
 
 **Projects**
